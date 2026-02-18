@@ -1,0 +1,24 @@
+{
+  "name": "zahner-materials-tool",
+  "version": "1.0.0",
+  "description": "Miro tool for searching Zahner architectural materials and systems",
+  "license": "MIT",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@mirohq/websdk-types": "latest",
+    "@types/react": "^18.0.24",
+    "@types/react-dom": "^18.0.8",
+    "@vitejs/plugin-react": "^2.2.0",
+    "@types/node": "^18.8.2",
+    "typescript": "4.9.5",
+    "vite": "3.0.3"
+  }
+}

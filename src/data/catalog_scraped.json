@@ -1,0 +1,949 @@
+[
+  {
+    "id": "mat-gb-60--stainless-steel",
+    "type": "material",
+    "name": "GB-60™ Stainless Steel",
+    "tagline": "Get GB-60 ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                            ",
+    "description": "Get GB-60 ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase GB-60 in sheets.",
+    "url": "https://azahner.com/materials/gb-60/",
+    "keywords": [
+      "zinc",
+      "textured",
+      "stainless steel",
+      "stainless",
+      "angel hair",
+      "polished",
+      "cladding",
+      "wall",
+      "copper",
+      "exterior",
+      "panel",
+      "screen",
+      "bead blast",
+      "steel",
+      "perforated",
+      "flat",
+      "imagewall",
+      "facade",
+      "interior"
+    ],
+    "tags": [
+      "zinc",
+      "textured",
+      "stainless steel",
+      "stainless",
+      "angel hair"
+    ]
+  },
+  {
+    "id": "mat-solanum--weathering-steel",
+    "type": "material",
+    "name": "Solanum™ Weathering Steel",
+    "tagline": "Get Solanum ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                          ",
+    "description": "Get Solanum ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Solanum in sheets.",
+    "url": "https://azahner.com/materials/solanum/",
+    "keywords": [
+      "corten",
+      "zinc",
+      "patina",
+      "durable",
+      "stainless steel",
+      "cor-ten",
+      "cladding",
+      "wall",
+      "copper",
+      "exterior",
+      "panel",
+      "weathering",
+      "solanum",
+      "weathering steel",
+      "steel",
+      "perforated",
+      "flat",
+      "imagewall",
+      "facade",
+      "interior"
+    ],
+    "tags": [
+      "corten",
+      "zinc",
+      "patina",
+      "durable",
+      "stainless steel"
+    ]
+  },
+  {
+    "id": "sys-zepps",
+    "type": "system",
+    "name": "ZEPPS™",
+    "tagline": "From signage to complete building envelopes, ZEPPS is ideal for projects with complex geometries",
+    "description": "From signage to complete building envelopes, ZEPPS is ideal for projects with complex geometries.",
+    "url": "https://azahner.com/capabilities/zepps/",
+    "keywords": [
+      "angel hair",
+      "curved",
+      "flat",
+      "sculptural",
+      "exterior",
+      "panel",
+      "stainless steel",
+      "parametric",
+      "zepps",
+      "interior",
+      "wall",
+      "roofing"
+    ],
+    "tags": [
+      "angel hair",
+      "curved",
+      "flat",
+      "sculptural",
+      "exterior"
+    ]
+  },
+  {
+    "id": "sys-custom-die",
+    "type": "system",
+    "name": "Custom Die",
+    "tagline": "Custom perforated Solanum screen engineered, fabricated, and installed by Zahner",
+    "description": "Custom perforated Solanum screen engineered, fabricated, and installed by Zahner.",
+    "url": "https://azahner.com/capabilities/custom-die/",
+    "keywords": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "custom",
+      "facade",
+      "die",
+      "screen",
+      "interior"
+    ],
+    "tags": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "custom",
+      "facade"
+    ]
+  },
+  {
+    "id": "mat-fuscara--blackened-stainless-s",
+    "type": "material",
+    "name": "Fuscara™ Blackened Stainless Steel",
+    "tagline": "Get Fuscara ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                          ",
+    "description": "Get Fuscara ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Fuscara in sheets.",
+    "url": "https://azahner.com/materials/fuscara/",
+    "keywords": [
+      "fuscara",
+      "zinc",
+      "patina",
+      "bronze",
+      "stainless steel",
+      "powder coat",
+      "blackened",
+      "stainless",
+      "cladding",
+      "wall",
+      "copper",
+      "exterior",
+      "panel",
+      "weathering steel",
+      "steel",
+      "perforated",
+      "flat",
+      "imagewall",
+      "facade",
+      "marine",
+      "interior"
+    ],
+    "tags": [
+      "fuscara",
+      "zinc",
+      "patina",
+      "bronze",
+      "stainless steel"
+    ]
+  },
+  {
+    "id": "sys-cross-seam-perf",
+    "type": "system",
+    "name": "Cross-Seam Perf™",
+    "tagline": "The Ballpark at America First Square, the new home of the Triple-A Salt Lake Bees",
+    "description": "The Ballpark at America First Square, the new home of the Triple-A Salt Lake Bees.",
+    "url": "https://azahner.com/capabilities/cross-seam-perf/",
+    "keywords": [
+      "perf",
+      "aluminum",
+      "perforated",
+      "cross",
+      "seam",
+      "panel",
+      "imagewall",
+      "parametric",
+      "screen",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "perf",
+      "aluminum",
+      "perforated",
+      "cross",
+      "seam"
+    ]
+  },
+  {
+    "id": "sys-cloudwall",
+    "type": "system",
+    "name": "CloudWall®",
+    "tagline": "CloudWall provides an infinitely customizable fin-based profile system developed by Zahner engineers",
+    "description": "CloudWall provides an infinitely customizable fin-based profile system developed by Zahner engineers. CloudWall provides an aesthetically intriguing form, as well as custom vertical louvers for shading. When used as a facade, CloudWall provides a self-contained structural system capable of supporting a glass curtainwall with no additional structure required.",
+    "url": "https://azahner.com/capabilities/cloudwall/",
+    "keywords": [
+      "aluminum",
+      "perforated",
+      "panel",
+      "ceiling",
+      "facade",
+      "louver",
+      "cloudwall",
+      "wall"
+    ],
+    "tags": [
+      "aluminum",
+      "perforated",
+      "panel",
+      "ceiling",
+      "facade"
+    ]
+  },
+  {
+    "id": "mat-plate-panel",
+    "type": "material",
+    "name": "Plate Panel™",
+    "tagline": "Plate Panel systems provide designers with a customizable facade system that can utilize almost any finish",
+    "description": "Plate Panel systems provide designers with a customizable facade system that can utilize almost any finish. Various aesthetics are achievable with this system, as it allows for a combination of varying panel sizes, orientations, and edge conditions that all have similar fabrication and installation techniques.",
+    "url": "https://azahner.com/products/plate-panel/",
+    "keywords": [
+      "angel hair",
+      "flat",
+      "panel",
+      "facade",
+      "cladding",
+      "plate",
+      "stainless steel",
+      "weathering steel",
+      "wall"
+    ],
+    "tags": [
+      "angel hair",
+      "flat",
+      "panel",
+      "facade",
+      "cladding"
+    ]
+  },
+  {
+    "id": "mat-star-blue--copper",
+    "type": "material",
+    "name": "Star Blue™ Copper",
+    "tagline": "Get Star Blue ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                        ",
+    "description": "Get Star Blue ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Star Blue in sheets.",
+    "url": "https://azahner.com/materials/star-blue/",
+    "keywords": [
+      "star",
+      "blue",
+      "copper",
+      "zinc",
+      "exterior",
+      "patina",
+      "verdigris",
+      "panel",
+      "flat",
+      "durable",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "interior",
+      "wall",
+      "roofing"
+    ],
+    "tags": [
+      "star",
+      "blue",
+      "copper",
+      "zinc",
+      "exterior"
+    ]
+  },
+  {
+    "id": "sys-louvered-zira",
+    "type": "system",
+    "name": "Louvered ZIRA™",
+    "tagline": "The 50 Hudson Yards Terrace canopy's underside panel perforations were created with Zahner's Louvered ZIRA™ technology",
+    "description": "The 50 Hudson Yards Terrace canopy's underside panel perforations were created with Zahner's Louvered ZIRA™ technology.",
+    "url": "https://azahner.com/capabilities/louvered-zira/",
+    "keywords": [
+      "canopy",
+      "perforated",
+      "louvered",
+      "flat",
+      "exterior",
+      "zira",
+      "panel",
+      "facade",
+      "screen",
+      "louver",
+      "wall"
+    ],
+    "tags": [
+      "canopy",
+      "perforated",
+      "louvered",
+      "flat",
+      "exterior"
+    ]
+  },
+  {
+    "id": "sys-embossing",
+    "type": "system",
+    "name": "Embossing",
+    "tagline": "Harim Group headquarters entrance has a curving stainless steel facade system made by Zahner",
+    "description": "Harim Group headquarters entrance has a curving stainless steel facade system made by Zahner.",
+    "url": "https://azahner.com/capabilities/embossing/",
+    "keywords": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "textured",
+      "exterior",
+      "flat",
+      "panel",
+      "embossing",
+      "facade",
+      "stainless steel",
+      "anodized",
+      "interior"
+    ],
+    "tags": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "textured",
+      "exterior"
+    ]
+  },
+  {
+    "id": "mat-surfaces",
+    "type": "material",
+    "name": "Surfaces™",
+    "tagline": "Zahner offers a range of steel, stainless steel, copper, and zinc flat sheet metal products available in a variety of si",
+    "description": "Zahner offers a range of steel, stainless steel, copper, and zinc flat sheet metal products available in a variety of sizes, thicknesses, and other product details.",
+    "url": "https://azahner.com/products/surface-sheets/",
+    "keywords": [
+      "surfaces",
+      "aluminum",
+      "copper",
+      "angel hair",
+      "zinc",
+      "patina",
+      "flat",
+      "panel",
+      "stainless steel",
+      "weathering steel",
+      "wall"
+    ],
+    "tags": [
+      "surfaces",
+      "aluminum",
+      "copper",
+      "angel hair",
+      "zinc"
+    ]
+  },
+  {
+    "id": "mat-dirty-penny--copper",
+    "type": "material",
+    "name": "Dirty Penny™ Copper",
+    "tagline": "Get Dirty Penny ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                      ",
+    "description": "Get Dirty Penny ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Dirty Penny in sheets.",
+    "url": "https://azahner.com/materials/dirty-penny/",
+    "keywords": [
+      "aluminum",
+      "dirty",
+      "perforated",
+      "embossed",
+      "copper",
+      "penny",
+      "zinc",
+      "patina",
+      "exterior",
+      "ceiling",
+      "panel",
+      "flat",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "aluminum",
+      "dirty",
+      "perforated",
+      "embossed",
+      "copper"
+    ]
+  },
+  {
+    "id": "sys-imagewall",
+    "type": "system",
+    "name": "ImageWall®",
+    "tagline": "ImageWall perforated metal panel systems enhance lobbies, decorate parking garages, refresh aging exteriors, partition o",
+    "description": "ImageWall perforated metal panel systems enhance lobbies, decorate parking garages, refresh aging exteriors, partition outdoor spaces, and more. Use ImageWall to bring patterns, logos, words, and images of all kinds to life in your designs through durable, affordable perforated metal.",
+    "url": "https://azahner.com/products/imagewall/",
+    "keywords": [
+      "perforated",
+      "angel hair",
+      "exterior",
+      "panel",
+      "imagewall",
+      "durable",
+      "stainless steel",
+      "weathering steel",
+      "wall"
+    ],
+    "tags": [
+      "perforated",
+      "angel hair",
+      "exterior",
+      "panel",
+      "imagewall"
+    ]
+  },
+  {
+    "id": "mat-baroque--zinc",
+    "type": "material",
+    "name": "Baroque™ Zinc",
+    "tagline": "Get Baroque ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                          ",
+    "description": "Get Baroque ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Baroque in sheets.",
+    "url": "https://azahner.com/materials/baroque/",
+    "keywords": [
+      "lightweight",
+      "aluminum",
+      "copper",
+      "zinc",
+      "patina",
+      "exterior",
+      "panel",
+      "flat",
+      "durable",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "baroque",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "lightweight",
+      "aluminum",
+      "copper",
+      "zinc",
+      "patina"
+    ]
+  },
+  {
+    "id": "sys-radius-reduction",
+    "type": "system",
+    "name": "Radius Reduction™",
+    "tagline": "Radius Reduction provides designers with a range of automated panel options with crisp, miter-like edges",
+    "description": "Radius Reduction provides designers with a range of automated panel options with crisp, miter-like edges. It provides an alternative to brake-folding metal, and gives increased accuracy and sharper edges.",
+    "url": "https://azahner.com/capabilities/radius-reduction/",
+    "keywords": [
+      "aluminum",
+      "radius",
+      "perforated",
+      "reduction",
+      "sculptural",
+      "exterior",
+      "ceiling",
+      "panel",
+      "facade",
+      "stainless steel"
+    ],
+    "tags": [
+      "aluminum",
+      "radius",
+      "perforated",
+      "reduction",
+      "sculptural"
+    ]
+  },
+  {
+    "id": "sys-selective-polish",
+    "type": "system",
+    "name": "Selective Polish",
+    "tagline": "Selective polishing can produce uniquely decorative designs on metals",
+    "description": "Selective polishing can produce uniquely decorative designs on metals. These effects are achievable through special resists as well as other methods. The exposed regions of the metal surface will receive textured polishes by blasting or brushing. This process gives the surface a highlighted appearance — a result of the alternating reflectivity.",
+    "url": "https://azahner.com/capabilities/selective-polish/",
+    "keywords": [
+      "selective",
+      "textured",
+      "polish",
+      "panel",
+      "facade",
+      "polished",
+      "screen",
+      "stainless steel"
+    ],
+    "tags": [
+      "selective",
+      "textured",
+      "polish",
+      "panel",
+      "facade"
+    ]
+  },
+  {
+    "id": "mat-flat-lap",
+    "type": "material",
+    "name": "Flat Lap™",
+    "tagline": "The aesthetic appearance of shingle or shake with the benefits of metal, Flat Lap is an easy to install, cost-effective ",
+    "description": "The aesthetic appearance of shingle or shake with the benefits of metal, Flat Lap is an easy to install, cost-effective shingle solution available in all Zahner Surfaces.",
+    "url": "https://azahner.com/products/flat-lap/",
+    "keywords": [
+      "lap",
+      "copper",
+      "angel hair",
+      "flat",
+      "zinc",
+      "panel",
+      "facade",
+      "stainless steel",
+      "weathering steel",
+      "wall"
+    ],
+    "tags": [
+      "lap",
+      "copper",
+      "angel hair",
+      "flat",
+      "zinc"
+    ]
+  },
+  {
+    "id": "sys-etching---engraving",
+    "type": "system",
+    "name": "Etching & Engraving",
+    "tagline": "Winged Refuge Sculpture at the Air Force Academy at Colorado Springs, by artist John Lajba",
+    "description": "Winged Refuge Sculpture at the Air Force Academy at Colorado Springs, by artist John Lajba.",
+    "url": "https://azahner.com/capabilities/etching-engraving/",
+    "keywords": [
+      "etching",
+      "aluminum",
+      "engraving",
+      "patina",
+      "panel",
+      "bronze",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "etching",
+      "aluminum",
+      "engraving",
+      "patina",
+      "panel"
+    ]
+  },
+  {
+    "id": "mat-oscura--blackened-steel",
+    "type": "material",
+    "name": "Oscura™ Blackened Steel",
+    "tagline": "Get Oscura ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                           ",
+    "description": "Get Oscura ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Oscura in sheets.",
+    "url": "https://azahner.com/materials/oscura/",
+    "keywords": [
+      "steel",
+      "perforated",
+      "copper",
+      "zinc",
+      "flat",
+      "patina",
+      "panel",
+      "imagewall",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "oscura",
+      "blackened",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "steel",
+      "perforated",
+      "copper",
+      "zinc",
+      "flat"
+    ]
+  },
+  {
+    "id": "mat-flat-seam",
+    "type": "material",
+    "name": "Flat Seam™",
+    "tagline": "Flat Seam is a ZahnerVersatile Systemthat offers a clean, fastener-free aesthetic and flexible layouts at affordable pri",
+    "description": "Flat Seam is a ZahnerVersatile Systemthat offers a clean, fastener-free aesthetic and flexible layouts at affordable prices.",
+    "url": "https://azahner.com/products/flat-seam/",
+    "keywords": [
+      "copper",
+      "complex geometry",
+      "angel hair",
+      "flat",
+      "zinc",
+      "seam",
+      "panel",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "wall"
+    ],
+    "tags": [
+      "copper",
+      "complex geometry",
+      "angel hair",
+      "flat",
+      "zinc"
+    ]
+  },
+  {
+    "id": "mat-roano--zinc",
+    "type": "material",
+    "name": "Roano™ Zinc",
+    "tagline": "Get Roano ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                            ",
+    "description": "Get Roano ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Roano in sheets.",
+    "url": "https://azahner.com/materials/roano/",
+    "keywords": [
+      "copper",
+      "zinc",
+      "exterior",
+      "patina",
+      "panel",
+      "flat",
+      "durable",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "weathering steel",
+      "interior",
+      "wall",
+      "roano"
+    ],
+    "tags": [
+      "copper",
+      "zinc",
+      "exterior",
+      "patina",
+      "panel"
+    ]
+  },
+  {
+    "id": "mat-drop---lock",
+    "type": "material",
+    "name": "Drop & Lock™",
+    "tagline": "Drop & Lock enables fast and sealant-free installation of metal panels and other hardware for architectural metal system",
+    "description": "Drop & Lock enables fast and sealant-free installation of metal panels and other hardware for architectural metal systems.",
+    "url": "https://azahner.com/products/drop-lock/",
+    "keywords": [
+      "angel hair",
+      "panel",
+      "drop",
+      "stainless steel",
+      "weathering steel",
+      "lock",
+      "wall"
+    ],
+    "tags": [
+      "angel hair",
+      "panel",
+      "drop",
+      "stainless steel",
+      "weathering steel"
+    ]
+  },
+  {
+    "id": "sys-custom-perforation",
+    "type": "system",
+    "name": "Custom Perforation",
+    "tagline": "Custom perforated-metal facade for Brickell Flatiron in Miami, produced by Zahner",
+    "description": "Custom perforated-metal facade for Brickell Flatiron in Miami, produced by Zahner.",
+    "url": "https://azahner.com/capabilities/custom-perforation/",
+    "keywords": [
+      "curvature",
+      "aluminum",
+      "perforated",
+      "embossed",
+      "mirror",
+      "custom",
+      "sculptural",
+      "flat",
+      "panel",
+      "imagewall",
+      "facade",
+      "screen",
+      "stainless steel",
+      "wall",
+      "perforation"
+    ],
+    "tags": [
+      "curvature",
+      "aluminum",
+      "perforated",
+      "embossed",
+      "mirror"
+    ]
+  },
+  {
+    "id": "mat-spectura--steel",
+    "type": "material",
+    "name": "Spectura™ Steel",
+    "tagline": "Get Spectura ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                         ",
+    "description": "Get Spectura ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Spectura in sheets.",
+    "url": "https://azahner.com/materials/spectura/",
+    "keywords": [
+      "spectura",
+      "steel",
+      "perforated",
+      "copper",
+      "zinc",
+      "flat",
+      "patina",
+      "panel",
+      "imagewall",
+      "durable",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "spectura",
+      "steel",
+      "perforated",
+      "copper",
+      "zinc"
+    ]
+  },
+  {
+    "id": "mat-hunter--zinc",
+    "type": "material",
+    "name": "Hunter™ Zinc",
+    "tagline": "Get Hunter ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                           ",
+    "description": "Get Hunter ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Hunter in sheets.",
+    "url": "https://azahner.com/materials/hunter/",
+    "keywords": [
+      "lightweight",
+      "copper",
+      "zinc",
+      "exterior",
+      "patina",
+      "panel",
+      "flat",
+      "durable",
+      "hunter",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "weathering steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "lightweight",
+      "copper",
+      "zinc",
+      "exterior",
+      "patina"
+    ]
+  },
+  {
+    "id": "mat-angel-hair--stainless-steel",
+    "type": "material",
+    "name": "Angel Hair® Stainless Steel",
+    "tagline": "Get Angel Hair ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                       ",
+    "description": "Get Angel Hair ready-to-install with one of Zahner’s Standard Products or Versatile Systems — or\n                                    purchase Angel Hair in sheets.",
+    "url": "https://azahner.com/materials/angel-hair/",
+    "keywords": [
+      "steel",
+      "perforated",
+      "hair",
+      "stainless",
+      "copper",
+      "angel hair",
+      "polished",
+      "zinc",
+      "exterior",
+      "flat",
+      "panel",
+      "imagewall",
+      "angel",
+      "facade",
+      "cladding",
+      "stainless steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "steel",
+      "perforated",
+      "hair",
+      "stainless",
+      "copper"
+    ]
+  },
+  {
+    "id": "mat-imagelines",
+    "type": "material",
+    "name": "ImageLines™",
+    "tagline": "ImageLines introduces brushstrokes to graphic perforation, generating an impressionistic style of emotion and movement t",
+    "description": "ImageLines introduces brushstrokes to graphic perforation, generating an impressionistic style of emotion and movement that can accentuate images, words, and architectural details such as wayfinding points, entrances, and fenestrations.",
+    "url": "https://azahner.com/products/imagelines/",
+    "keywords": [
+      "lightweight",
+      "perforated",
+      "angel hair",
+      "panel",
+      "durable",
+      "imagelines",
+      "stainless steel",
+      "weathering steel",
+      "wall"
+    ],
+    "tags": [
+      "lightweight",
+      "perforated",
+      "angel hair",
+      "panel",
+      "durable"
+    ]
+  },
+  {
+    "id": "mat-moda",
+    "type": "material",
+    "name": "Moda™",
+    "tagline": "Moda offers designers and architects the patinas, patterns, and finishes ofZahner Surfacesin four mix-and-match panel si",
+    "description": "Moda offers designers and architects the patinas, patterns, and finishes ofZahner Surfacesin four mix-and-match panel sizes. Its clean, modern lines provide symmetry and order in various metal textures and colors, from moderately reflective to muted and earth-toned. Easily specified, ordered, and installed, Moda is a cost-effective and convenient way to add visual interest and durability with flexibility and economy.",
+    "url": "https://azahner.com/products/moda/",
+    "keywords": [
+      "perforated",
+      "copper",
+      "angel hair",
+      "zinc",
+      "patina",
+      "exterior",
+      "panel",
+      "moda",
+      "facade",
+      "stainless steel",
+      "weathering steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "perforated",
+      "copper",
+      "angel hair",
+      "zinc",
+      "patina"
+    ]
+  },
+  {
+    "id": "sys-undulated-metal",
+    "type": "system",
+    "name": "Undulated Metal",
+    "tagline": "Art wall, fabricated in solanum steel and aluminum, at the hyatt regency hotel in houston",
+    "description": "Art wall, fabricated in solanum steel and aluminum, at the hyatt regency hotel in houston.",
+    "url": "https://azahner.com/capabilities/undulated-metal/",
+    "keywords": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "sculptural",
+      "exterior",
+      "flat",
+      "ceiling",
+      "panel",
+      "metal",
+      "facade",
+      "undulated",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "aluminum",
+      "perforated",
+      "embossed",
+      "sculptural",
+      "exterior"
+    ]
+  },
+  {
+    "id": "mat-inverted-seam",
+    "type": "material",
+    "name": "Inverted Seam™",
+    "tagline": "Inverted Seam is a roof system that provides designers with a smooth uniform metal surface on for a variety of roof appl",
+    "description": "Inverted Seam is a roof system that provides designers with a smooth uniform metal surface on for a variety of roof applications including low-pitch surfaces. The system provides a powerful method for controlling precipitation through subsurface channels with no visible fasteners.",
+    "url": "https://azahner.com/products/inverted-seam/",
+    "keywords": [
+      "aluminum",
+      "angel hair",
+      "inverted",
+      "seam",
+      "flat",
+      "brass",
+      "panel",
+      "cladding",
+      "stainless steel",
+      "wall"
+    ],
+    "tags": [
+      "aluminum",
+      "angel hair",
+      "inverted",
+      "seam",
+      "flat"
+    ]
+  },
+  {
+    "id": "sur-materials",
+    "type": "surface",
+    "name": "MATERIALS",
+    "tagline": "Zahner now offersEnvironmental Product Declarations(EPDs) for select Zahner Surfaces",
+    "description": "Zahner now offersEnvironmental Product Declarations(EPDs) for select Zahner Surfaces. These independently verified reports provide transparent data on the environmental impact of our materials, helping architects, builders, and owners achieve sustainability goals and green building certifications.",
+    "url": "https://www.azahner.com/products/surfaces",
+    "keywords": [
+      "materials",
+      "aluminum",
+      "copper",
+      "angel hair",
+      "zinc",
+      "patina",
+      "exterior",
+      "panel",
+      "flat",
+      "stainless steel",
+      "weathering steel",
+      "interior",
+      "wall"
+    ],
+    "tags": [
+      "materials",
+      "aluminum",
+      "copper",
+      "angel hair",
+      "zinc"
+    ]
+  }
+]
